@@ -1,0 +1,11 @@
+{
+    "contract": "bodhi.open.v2",
+    "identity": "100048777766367/open",
+    "epoch": 1,
+    "timestamp": 1798505488,
+    "target_repo": "retina",
+    "file_count": 13,
+    "class_count": 2,
+    "function_count": 12,
+    "cid": "3f1f93756ec15bc5312efaac490e9eba9a8022a6aea397e5f1680910392192d18e563b8b58bbb8b73e91e5dda1de44b720166c7360fc99264b25ca4e930cf792"
+}

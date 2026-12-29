@@ -1,6 +1,13 @@
-# 🔪 Bodhi Sovereign Node: `open`
-> **Nhiệm vụ:** Con Dao Mổ Xẻ & Bàn Giải Phẫu Nút Mạng 5 Cấp Độ (Tên ──► Tree ──► Thư mục ──► File ──► Code & Hàm).
+# 🔬 BODHI OPEN v2.0 — TRẠM GIẢI PHẪU 5 TẦNG THỰC TẾ
 
-- **Đối tác tri thức:** Kết nối đồng bộ với kho nhãn dán `100048777766367/storage`.
-- **Hạ tầng:** Python 3.14 & Actions Setup v7.
-- **Nguyên lý:** Không code cứng ──► Báo động cái chưa có ──► Dạy tại chỗ ──► Nhớ vĩnh viễn ──► Cách ly ngoài repo.
+> **Hợp đồng:** `bodhi.open.v2` | **Kỷ nguyên:** `#1` | **Cập nhật:** `2026-12-29 00:51 UTC`
+> **Repo giải phẫu (Read-Only):** [`100048777766367/retina`](https://github.com/100048777766367/retina) (`@19c15ba`)
+
+| Tầng Giải Phẫu | Kết Quả Đo Thực |
+| :--- | :---: |
+| **Tầng 2 — Thư mục** | `6` thư mục |
+| **Tầng 3 — Tệp tin & SHA-256** | `13` tệp (`13,275` bytes) |
+| **Tầng 4 — AST Classes** | `2` class |
+| **Tầng 5 — AST Functions** | `12` hàm/method |
+
+*Hồ sơ chi tiết lưu tại [`synapses/dissection_dossier.json`](synapses/dissection_dossier.json) và đồng bộ sang `/tmp/bodhi_dissector/*_out.json` cho trạm `tag`.*

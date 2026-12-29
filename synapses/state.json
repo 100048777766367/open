@@ -1,0 +1,25 @@
+{
+    "generation_epoch": 1,
+    "last_timestamp": 1798505488,
+    "updated_utc": "2026-12-29 00:51 UTC",
+    "target_repo": "retina",
+    "commit_sha": "19c15ba",
+    "summary": {
+        "total_paths": 18,
+        "directory_count": 6,
+        "file_count": 13,
+        "total_bytes": 13275,
+        "class_count": 2,
+        "function_count": 12,
+        "extensions": {
+            "(none)": 1,
+            ".json": 3,
+            ".md": 1,
+            ".py": 5,
+            ".yml": 2,
+            "dockerfile": 1
+        }
+    },
+    "quantum_cid": "3f1f93756ec15bc5312efaac490e9eba9a8022a6aea397e5f1680910392192d18e563b8b58bbb8b73e91e5dda1de44b720166c7360fc99264b25ca4e930cf792",
+    "status": "open_v2_dissected"
+}

@@ -1,0 +1,222 @@
+{
+  "repo": "retina",
+  "summary": {
+    "total_paths": 18,
+    "directory_count": 6,
+    "file_count": 13,
+    "total_bytes": 13275,
+    "class_count": 2,
+    "function_count": 12,
+    "extensions": {
+      "(none)": 1,
+      ".json": 3,
+      ".md": 1,
+      ".py": 5,
+      ".yml": 2,
+      "dockerfile": 1
+    }
+  },
+  "directories": [
+    {
+      "path": ".",
+      "depth": 0,
+      "file_count": 4
+    },
+    {
+      "path": ".github",
+      "depth": 1,
+      "file_count": 1
+    },
+    {
+      "path": ".github/workflows",
+      "depth": 2,
+      "file_count": 1
+    },
+    {
+      "path": "cells",
+      "depth": 1,
+      "file_count": 1
+    },
+    {
+      "path": "receptors",
+      "depth": 1,
+      "file_count": 3
+    },
+    {
+      "path": "synapses",
+      "depth": 1,
+      "file_count": 3
+    }
+  ],
+  "files": [
+    {
+      "path": "Dockerfile",
+      "size_bytes": 199,
+      "size": 199,
+      "is_binary": false,
+      "hash": "43bafc0027107ec1"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 8,
+      "size": 8,
+      "is_binary": false,
+      "hash": "e44768d8d2cc50cf"
+    },
+    {
+      "path": "retina_engine.py",
+      "size_bytes": 2523,
+      "size": 2523,
+      "is_binary": false,
+      "hash": "bc67ee50ebb3cc24"
+    },
+    {
+      "path": "synapse_forward.json",
+      "size_bytes": 110,
+      "size": 110,
+      "is_binary": false,
+      "hash": "50ea739b2973fdd5"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "size_bytes": 758,
+      "size": 758,
+      "is_binary": false,
+      "hash": "67fe1bb9a8e28b45"
+    },
+    {
+      "path": ".github/workflows/retina_lifecycle.yml",
+      "size_bytes": 2018,
+      "size": 2018,
+      "is_binary": false,
+      "hash": "26a322eb108f1502"
+    },
+    {
+      "path": "cells/conv_cell.py",
+      "size_bytes": 1975,
+      "size": 1975,
+      "is_binary": false,
+      "hash": "1b28390cc3dcf063"
+    },
+    {
+      "path": "receptors/cascade_receptor.py",
+      "size_bytes": 1053,
+      "size": 1053,
+      "is_binary": false,
+      "hash": "9a0ea1a75755775e"
+    },
+    {
+      "path": "receptors/contract_receptor.py",
+      "size_bytes": 1242,
+      "size": 1242,
+      "is_binary": false,
+      "hash": "2743f768bbdce0be"
+    },
+    {
+      "path": "receptors/mesh_receptor.py",
+      "size_bytes": 3002,
+      "size": 3002,
+      "is_binary": false,
+      "hash": "285fc11a578eb8ee"
+    },
+    {
+      "path": "synapses/.gitkeep",
+      "size_bytes": 1,
+      "size": 1,
+      "is_binary": false,
+      "hash": "01ba4719c80b6fe9"
+    },
+    {
+      "path": "synapses/k_horiz.json",
+      "size_bytes": 192,
+      "size": 192,
+      "is_binary": false,
+      "hash": "29a468f60dea0016"
+    },
+    {
+      "path": "synapses/k_vert.json",
+      "size_bytes": 194,
+      "size": 194,
+      "is_binary": false,
+      "hash": "c413a7f528b75051"
+    }
+  ],
+  "classes": [
+    {
+      "file": "retina_engine.py",
+      "name": "RetinaEngine",
+      "line": 6
+    },
+    {
+      "file": "cells/conv_cell.py",
+      "name": "ConvCell",
+      "line": 5
+    }
+  ],
+  "functions": [
+    {
+      "file": "retina_engine.py",
+      "name": "__init__",
+      "line": 7
+    },
+    {
+      "file": "retina_engine.py",
+      "name": "see_and_emit",
+      "line": 13
+    },
+    {
+      "file": "retina_engine.py",
+      "name": "absorb_brain_feedback",
+      "line": 37
+    },
+    {
+      "file": "cells/conv_cell.py",
+      "name": "__init__",
+      "line": 6
+    },
+    {
+      "file": "cells/conv_cell.py",
+      "name": "load_self",
+      "line": 19
+    },
+    {
+      "file": "cells/conv_cell.py",
+      "name": "scan_patch",
+      "line": 34
+    },
+    {
+      "file": "cells/conv_cell.py",
+      "name": "update_from_brain_gradient",
+      "line": 42
+    },
+    {
+      "file": "cells/conv_cell.py",
+      "name": "save_self",
+      "line": 50
+    },
+    {
+      "file": "receptors/cascade_receptor.py",
+      "name": "try_fetch",
+      "line": 10
+    },
+    {
+      "file": "receptors/cascade_receptor.py",
+      "name": "main",
+      "line": 21
+    },
+    {
+      "file": "receptors/contract_receptor.py",
+      "name": "verify_and_purify",
+      "line": 7
+    },
+    {
+      "file": "receptors/mesh_receptor.py",
+      "name": "search_global_brain_mesh",
+      "line": 10
+    }
+  ],
+  "epoch": 1,
+  "commit_sha": "19c15ba",
+  "updated_utc": "2026-12-29 00:51 UTC",
+  "quantum_cid": "3f1f93756ec15bc5312efaac490e9eba9a8022a6aea397e5f1680910392192d18e563b8b58bbb8b73e91e5dda1de44b720166c7360fc99264b25ca4e930cf792"
+}
