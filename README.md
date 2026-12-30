@@ -1,7 +1,7 @@
 # 🔬 BODHI OPEN v2.0 — TRẠM GIẢI PHẪU 5 TẦNG THỰC TẾ
 
-> **Hợp đồng:** `bodhi.open.v2` | **Kỷ nguyên:** `#4` | **Cập nhật:** `2026-12-30 06:07 UTC`
-> **Repo giải phẫu (Read-Only):** [`100048777766367/retina`](https://github.com/100048777766367/retina) (`@72333bd`)
+> **Hợp đồng:** `bodhi.open.v2` | **Kỷ nguyên:** `#5` | **Cập nhật:** `2026-12-30 16:00 UTC`
+> **Repo giải phẫu (Read-Only):** [`100048777766367/retina`](https://github.com/100048777766367/retina) (`@4622950`)
 
 | Tầng Giải Phẫu | Kết Quả Đo Thực |
 | :--- | :---: |
